@@ -1,6 +1,6 @@
 # Rodada do agente cliente: PASS
 
-7 aprovados, 0 reprovados. Sandbox: `/Users/brunnacroches/.claude/sandboxes/client-agent/emporio-musica-agent/20261201-092612`.
+7 aprovados, 0 reprovados. Sandbox: `~/.claude/sandboxes/client-agent/emporio-musica-agent/20261201-092612`.
 
 ## guitars-under-1000 (text): pass
 

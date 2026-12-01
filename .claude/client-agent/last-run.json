@@ -1,8 +1,8 @@
 {
  "runner": "client-agent/run.py",
  "version": 1,
- "repo": "/Users/brunnacroches/Projects/emporio-musica-agent",
- "sandbox": "/Users/brunnacroches/.claude/sandboxes/client-agent/emporio-musica-agent/20261201-092612",
+ "repo": "~/Projects/emporio-musica-agent",
+ "sandbox": "~/.claude/sandboxes/client-agent/emporio-musica-agent/20261201-092612",
  "channel": "http",
  "started_at_epoch": 1796127972.301018,
  "finished_at_epoch": 1796128007.7527812,
