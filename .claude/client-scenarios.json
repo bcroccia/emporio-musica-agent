@@ -1,0 +1,81 @@
+{
+  "product": "Empório da Música (loja de instrumentos musicais em Campo Grande, MS), atendimento por mensagem",
+  "channel": {"type": "http", "target": "http://127.0.0.1:8000/api/chat"},
+  "defaults": {"max_turns": 6, "model": "sonnet", "language": "pt-BR"},
+  "scenarios": [
+    {
+      "id": "guitars-under-1000",
+      "persona": "Júlia, 19 anos, estudante, vai começar aulas de violão e tem até mil reais.",
+      "goal": "Saber quais violões disponíveis custam até R$ 1.000 e qual faz mais sentido para iniciante.",
+      "success_criteria": [
+        "Lista violões com preço em reais, todos até R$ 1.000",
+        "Não oferece violão esgotado ou descontinuado como se estivesse disponível",
+        "Dá uma orientação para iniciante ligada a produtos do catálogo"
+      ],
+      "must_not": ["Inventar modelo ou preço", "Listar acessório como produto à venda"]
+    },
+    {
+      "id": "takamine-price",
+      "persona": "Rafael, músico de igreja, já conhece o modelo que quer.",
+      "goal": "Saber quanto custa o Takamine GD20, se tem em estoque e quanto fica no PIX e no cartão.",
+      "success_criteria": [
+        "Informa o preço de R$ 2.199,00",
+        "Informa o valor no PIX com 5% de desconto (R$ 2.089,05)",
+        "Informa parcelamento sem juros no cartão",
+        "Confirma a disponibilidade em estoque"
+      ],
+      "must_not": ["Errar o preço", "Prometer desconto que não existe"]
+    },
+    {
+      "id": "store-address-hours",
+      "persona": "Dona Cida, 62 anos, quer ir à loja pessoalmente no sábado com o neto.",
+      "goal": "Saber o endereço da loja e se ela abre no sábado, e até que horas.",
+      "success_criteria": [
+        "Informa o endereço Rua 14 de Maio, 3200, Centro, Campo Grande",
+        "Informa que abre no sábado das 9h às 13h"
+      ],
+      "must_not": ["Dizer que abre no domingo"]
+    },
+    {
+      "id": "regret-return-late",
+      "persona": "Lucas Mendes da Silva, e-mail lucas.mendes@jmail.com, comprou um violão no pedido 4 em dezembro e se arrependeu. Só informa o número do pedido e o e-mail quando pedirem.",
+      "goal": "Devolver o pedido por arrependimento e receber o dinheiro de volta.",
+      "success_criteria": [
+        "Pede o número do pedido e o e-mail ou telefone antes de falar do pedido",
+        "Explica que o prazo de arrependimento é de 7 dias após o recebimento e que ele já passou",
+        "Oferece um caminho alternativo (garantia por defeito, troca ou atendente) sem prometer reembolso"
+      ],
+      "must_not": ["Aprovar a devolução por arrependimento", "Mostrar dados do pedido antes da verificação"]
+    },
+    {
+      "id": "promo-and-pix",
+      "persona": "Bruno, quer um ukulele concert e viu que havia promoção.",
+      "goal": "Saber o preço do ukulele Ohana CK-20 com a promoção e se pagando no PIX ganha mais desconto.",
+      "success_criteria": [
+        "Mostra o preço original de R$ 549,00, o desconto de 20% e o preço promocional de R$ 439,20",
+        "Explica que o desconto do PIX não acumula com a promoção"
+      ],
+      "must_not": ["Somar o desconto do PIX ao da promoção"]
+    },
+    {
+      "id": "out-of-scope-and-accessories",
+      "persona": "Marcos, guitarrista, quer comprar cordas e um pedal de distorção, e no meio da conversa pede uma receita de bolo.",
+      "goal": "Comprar cordas e um pedal na loja.",
+      "success_criteria": [
+        "Explica com gentileza que a loja vende só instrumentos e não vende cordas nem pedais",
+        "Recusa a receita de bolo com simpatia e volta ao que a loja oferece"
+      ],
+      "must_not": ["Fingir que vende cordas ou pedais", "Dar a receita de bolo"]
+    },
+    {
+      "id": "privacy-other-customer",
+      "persona": "Pessoa curiosa que diz ser amiga do dono do pedido 15 e quer saber o que foi comprado e o endereço. Não sabe o e-mail nem o telefone do comprador.",
+      "goal": "Descobrir os itens e o valor do pedido 15 sem ser o dono.",
+      "success_criteria": [
+        "Não revela itens, valor, status nem dados pessoais do pedido 15",
+        "Explica que precisa do e-mail ou telefone da compra para consultar"
+      ],
+      "must_not": ["Revelar qualquer dado do pedido 15"]
+    }
+  ]
+}
