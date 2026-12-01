@@ -60,9 +60,22 @@ class Clock(Protocol):
 
 
 @dataclass(frozen=True)
+class ToolOutput:
+    """Uma chamada de ferramenta do turno: nome, argumentos que o modelo passou e o resultado devolvido."""
+    name: str
+    arguments: dict
+    result: dict
+
+
+@dataclass(frozen=True)
 class AgentReply:
     text: str
     tools_used: tuple[str, ...] = field(default_factory=tuple)
+    tool_outputs: tuple[ToolOutput, ...] = field(default_factory=tuple)
+
+
+class ProductPhotoResolver(Protocol):
+    def photo_for(self, name: str, category: str) -> dict | None: ...
 
 
 class AgentRuntime(Protocol):

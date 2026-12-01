@@ -4,6 +4,7 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass
 
+from emporio_agent.application.chat_cards import ChatCardBuilder
 from emporio_agent.application.ports import AgentReply, AgentRuntime, ConversationStore
 
 MAX_MESSAGE_CHARS = 2000
@@ -26,12 +27,14 @@ class ChatResult:
     reply: str
     tools_used: tuple[str, ...]
     degraded: bool = False
+    cards: tuple[dict, ...] = ()
 
 
 class ChatService:
-    def __init__(self, runtime: AgentRuntime, store: ConversationStore) -> None:
+    def __init__(self, runtime: AgentRuntime, store: ConversationStore, cards: ChatCardBuilder | None = None) -> None:
         self._runtime = runtime
         self._store = store
+        self._cards = cards
 
     @staticmethod
     def _validate(session_id: str, message: str) -> str:
@@ -54,7 +57,8 @@ class ChatService:
             self._store.append(session_id, "assistant", FALLBACK_REPLY)
             return ChatResult(FALLBACK_REPLY, (), degraded=True)
         self._store.append(session_id, "assistant", reply.text)
-        return ChatResult(reply.text, reply.tools_used)
+        cards = tuple(self._cards.build(reply.tool_outputs)) if self._cards else ()
+        return ChatResult(reply.text, reply.tools_used, cards=cards)
 
     def history(self, session_id: str) -> list[dict]:
         return [{"role": t.role, "text": t.text, "created_at": t.created_at}

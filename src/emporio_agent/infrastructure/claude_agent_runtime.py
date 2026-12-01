@@ -7,16 +7,17 @@ servidor), a conversa é retomada com o histórico salvo no SQLite, injetado na 
 from __future__ import annotations
 
 import asyncio
+import json
 import logging
 import time
 from dataclasses import dataclass, field
 
 from claude_agent_sdk import (AssistantMessage, ClaudeAgentOptions, ClaudeSDKClient, ClaudeSDKError,
-                              ResultMessage, TextBlock, ToolUseBlock)
+                              ResultMessage, TextBlock, ToolResultBlock, ToolUseBlock, UserMessage)
 
 from emporio_agent.application.chat_service import AgentUnavailableError
 from emporio_agent.application.persona import build_system_prompt
-from emporio_agent.application.ports import AgentReply, ChatTurn, Clock
+from emporio_agent.application.ports import AgentReply, ChatTurn, Clock, ToolOutput
 from emporio_agent.application.tools.store_toolset import StoreToolset
 from emporio_agent.infrastructure.claude_tool_server import build_store_server, qualified_name
 
@@ -25,6 +26,7 @@ IDLE_SECONDS = 15 * 60
 MAX_LIVE_SESSIONS = 20
 MAX_AGENT_TURNS = 12
 RESUME_TURNS = 12
+TOOL_PREFIX = qualified_name("")
 
 
 @dataclass
@@ -33,6 +35,19 @@ class _LiveSession:
     last_used: float = field(default_factory=time.monotonic)
     lock: asyncio.Lock = field(default_factory=asyncio.Lock)
     fresh: bool = True
+
+
+def tool_output(call: ToolUseBlock | None, block: ToolResultBlock) -> ToolOutput | None:
+    """Resultado de ferramenta da loja como dado; ferramenta alheia, erro ou texto não-JSON ficam de fora."""
+    if call is None or not call.name.startswith(TOOL_PREFIX) or block.is_error:
+        return None
+    parts = block.content if isinstance(block.content, list) else [{"type": "text", "text": block.content or ""}]
+    text = "".join(part.get("text", "") for part in parts if isinstance(part, dict))
+    try:
+        result = json.loads(text)
+    except json.JSONDecodeError:
+        return None
+    return ToolOutput(call.name.removeprefix(TOOL_PREFIX), dict(call.input), result) if isinstance(result, dict) else None
 
 
 def resume_preamble(history: list[ChatTurn]) -> str:
@@ -85,21 +100,26 @@ class ClaudeAgentRuntime:
 
     async def _collect(self, client: ClaudeSDKClient) -> AgentReply:
         final_text: list[str] = []
-        tools: list[str] = []
+        calls: dict[str, ToolUseBlock] = {}
+        outputs: list[ToolOutput] = []
         async for message in client.receive_response():
             if isinstance(message, AssistantMessage):
                 if any(isinstance(block, ToolUseBlock) for block in message.content):
                     final_text = []  # texto antes de usar ferramenta é preâmbulo ("vou consultar")
                 for block in message.content:
                     if isinstance(block, ToolUseBlock):
-                        tools.append(block.name.removeprefix("mcp__store__"))
+                        calls[block.id] = block
                     elif isinstance(block, TextBlock) and block.text.strip():
                         final_text.append(block.text.strip())
+            elif isinstance(message, UserMessage) and isinstance(message.content, list):
+                outputs += [output for block in message.content if isinstance(block, ToolResultBlock)
+                            and (output := tool_output(calls.get(block.tool_use_id), block)) is not None]
             elif isinstance(message, ResultMessage) and message.is_error:
                 raise AgentUnavailableError(f"resultado com erro: {message.subtype}")
         if not final_text:
             raise AgentUnavailableError("o modelo não produziu resposta em texto")
-        return AgentReply("\n\n".join(final_text), tuple(tools))
+        tools = tuple(block.name.removeprefix(TOOL_PREFIX) for block in calls.values())
+        return AgentReply("\n\n".join(final_text), tools, tuple(outputs))
 
     async def reply(self, session_id: str, message: str, history: list[ChatTurn]) -> AgentReply:
         try:

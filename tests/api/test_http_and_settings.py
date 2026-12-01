@@ -32,7 +32,7 @@ def client(tmp_path: Path) -> TestClient:
 def test_chat_round_trip_and_history(client: TestClient) -> None:
     response = client.post("/api/chat", json={"session_id": "web-1", "message": "oi"})
     assert response.status_code == 200 and response.json() == {
-        "reply": "eco: oi", "tools_used": ["search_products"], "degraded": False}
+        "reply": "eco: oi", "tools_used": ["search_products"], "degraded": False, "cards": []}
     assert len(client.get("/api/history/web-1").json()["messages"]) == 2
 
 

@@ -1,49 +1,45 @@
 # Cenário guitars-under-1000
 
-**Cliente:** Oi, tudo bem? Vou começar aulas de violão e tenho até 1000 reais. Quais violões vocês têm disponíveis nessa faixa?
+**Cliente:** Oi! Vou começar aulas de violão e posso gastar até R$ 1.000. Quais violões vocês têm disponíveis até esse valor?
 
-**Atendimento** (7.06 s):
+**Atendimento** (7.82 s):
 
-Oi, tudo bem? Que legal começar as aulas! Com até R$ 1.000,00, você tem boas opções.
+Oi! Que legal que você vai começar. Estes são os violões disponíveis até R$ 1.000:
 
-Para quem está começando, o **nylon** costuma ser mais confortável para os dedos. O **aço** tem som mais brilhante, comum no pop e no sertanejo, mas exige um pouco mais no início.
+**Nylon (cordas macias, ótimas para iniciantes)**
+- Tagima Memphis AC-39: R$ 429,90 (PIX R$ 408,41 ou 5x de R$ 85,98)
+- Rozini RC-104 Estudante: R$ 459,90 (PIX R$ 436,91 ou 5x de R$ 91,98)
+- Yamaha C40: R$ 599,90 (PIX R$ 569,91 ou 6x de R$ 99,98)
+- Giannini GN-15 Cedro: R$ 689,00 (PIX R$ 654,55 ou 6x de R$ 114,83)
 
-**Nylon**
-- **Tagima Memphis AC-39 Natural:** R$ 429,90 (PIX R$ 408,41 ou 5x de R$ 85,98)
-- **Rozini RC-104 Estudante:** R$ 459,90 (PIX R$ 436,91 ou 5x de R$ 91,98)
-- **Yamaha C40 Natural:** R$ 599,90 (PIX R$ 569,91 ou 6x de R$ 99,98)
-- **Giannini GN-15 Cedro Natural:** R$ 689,00 (PIX R$ 654,55 ou 6x de R$ 114,83)
+**Aço (som mais brilhante, cordas mais duras para os dedos)**
+- Shelby SN-100 Folk: R$ 549,00 (PIX R$ 521,55 ou 6x de R$ 91,50)
+- Giannini GF-1R Folk Sunburst: R$ 579,90 (PIX R$ 550,91 ou 6x de R$ 96,65)
+- Yamaha F310: R$ 699,90 (PIX R$ 664,91 ou 6x de R$ 116,65)
+- Tagima Dallas com afinador: R$ 749,00 (PIX R$ 711,55 ou 7x de R$ 107,00)
 
-**Aço**
-- **Shelby SN-100 Folk Preto:** R$ 549,00 (PIX R$ 521,55 ou 6x de R$ 91,50)
-- **Giannini GF-1R Folk Sunburst:** R$ 579,90 (PIX R$ 550,91 ou 6x de R$ 96,65)
-- **Yamaha F310 Natural:** R$ 699,90 (PIX R$ 664,91 ou 6x de R$ 116,65)
-- **Tagima Dallas Tuner Natural:** R$ 749,00 (PIX R$ 711,55 ou 7x de R$ 107,00)
+As parcelas são sem juros. Para quem está começando, o violão de nylon costuma ser mais confortável nos dedos. O Yamaha C40 é uma escolha muito popular nas aulas.
 
-As parcelas são sem juros e todos esses estão em estoque.
-
-Você já sabe qual estilo quer tocar ou se o professor pediu nylon ou aço? Assim eu ajudo a escolher, ou posso ajudar em mais alguma coisa.
+Que estilo de música você quer tocar? Com isso eu te ajudo a escolher. Posso ajudar em mais alguma coisa?
 
 _Ferramentas consultadas: `search_products`_
 
 ---
 
-**Cliente:** Ainda não sei o estilo, gosto de pop e MPB. Qual desses você acha que faz mais sentido pra iniciante? E tem algum mais barato que 429?
+**Cliente:** Todos esses estão em estoque mesmo? Tem algum esgotado ou que saiu de linha? Queria tocar MPB e músicas românticas, qual você indica?
 
-**Atendimento** (5.15 s):
+**Atendimento** (4.32 s):
 
-Para você, eu iria no **Yamaha C40 Nylon**, por R$ 599,90 (PIX R$ 569,91 ou 6x de R$ 99,98 sem juros). Temos em estoque.
+Sim, todos os oito que listei têm estoque agora. Dois violões dessa faixa de preço não estão disponíveis:
+- Shelby SN-7C 7 Cordas Nylon: saiu de linha.
+- Giannini GF-3D Dreadnought Sunburst: está sem estoque no momento.
 
-- **Feito para estudar:** a descrição do modelo indica para estudantes e iniciantes, com boa projeção sonora.
-- **Confortável:** as cordas de nylon são mais macias para os dedos.
-- **Combina com seu gosto:** o nylon é um clássico na MPB e também funciona bem em pop acústico.
+Para MPB e músicas românticas, eu indicaria um violão de nylon. O som é macio e quente, é o mais usado em bossa nova e MPB, e é mais gentil com os dedos de quem está começando. Minhas duas indicações:
+- **Yamaha C40 (R$ 599,90):** marca muito usada em aulas, tem boa afinação e é um ótimo custo-benefício. Tem 12 unidades em estoque.
+- **Giannini GN-15 Cedro (R$ 689,00):** tem tampo de cedro, que dá um timbre mais encorpado e aveludado. É uma boa opção se você quer um som mais bonito desde o início. Tem 6 unidades em estoque.
 
-Se mais para a frente você quiser aquele som mais brilhante do pop, aí o aço entra na conversa. Vale confirmar com o professor antes de comprar.
+Se quiser gastar menos, o Tagima Memphis AC-39 (R$ 429,90) também atende bem para começar.
 
-Sobre preço, não encontrei nenhum violão abaixo de R$ 429,90. O mais em conta é o **Tagima Memphis AC-39 Nylon**, por R$ 429,90 (PIX R$ 408,41 ou 5x de R$ 85,98). É uma boa opção se a ideia for gastar menos no começo.
-
-Quer comparar os dois ou posso ajudar em mais alguma coisa?
-
-_Ferramentas consultadas: `search_products`, `get_product_details`_
+Quer que eu detalhe as especificações de algum deles? Posso ajudar em mais alguma coisa?
 
 ---

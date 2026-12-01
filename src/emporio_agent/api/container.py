@@ -8,6 +8,7 @@ from pathlib import Path
 
 from pydantic import BaseModel, Field, field_validator
 
+from emporio_agent.application.chat_cards import ChatCardBuilder
 from emporio_agent.application.chat_service import ChatService
 from emporio_agent.application.tools.catalog_tools import CatalogTools
 from emporio_agent.application.tools.order_tools import OrderTools
@@ -15,6 +16,7 @@ from emporio_agent.application.tools.store_info_tools import StoreInfoTools
 from emporio_agent.application.tools.store_toolset import StoreToolset
 from emporio_agent.infrastructure.claude_agent_runtime import ClaudeAgentRuntime
 from emporio_agent.infrastructure.csv_catalog_repository import CsvCatalogRepository
+from emporio_agent.infrastructure.json_product_photos import JsonProductPhotoResolver
 from emporio_agent.infrastructure.jsonl_handoff_queue import JsonlHandoffQueue
 from emporio_agent.infrastructure.pdf_policy_retriever import BM25PolicyRetriever
 from emporio_agent.infrastructure.sqlite_conversation_store import SqliteConversationStore
@@ -44,6 +46,9 @@ class Settings(BaseModel):
                "reference_date": os.getenv("STORE_REFERENCE_DATE") or None}
         return cls(**{key: value for key, value in raw.items() if value is not None})
 
+PHOTOS_FILE = "product_photos.json"
+PHOTOS_DIR = "product_photos"
+
 
 def _json_without_comments(path: Path) -> dict:
     return {k: v for k, v in json.loads(path.read_text(encoding="utf-8")).items() if not k.startswith("_")}
@@ -63,4 +68,5 @@ def build_chat_service(settings: Settings | None = None) -> ChatService:
     settings = settings or Settings.from_env()
     clock = StoreClock(settings.reference_date)
     runtime = ClaudeAgentRuntime(build_toolset(settings, clock), clock, settings.model, settings.effort)
-    return ChatService(runtime, SqliteConversationStore(settings.var_dir / "conversations.db"))
+    cards = ChatCardBuilder(JsonProductPhotoResolver(settings.data_dir / PHOTOS_FILE))
+    return ChatService(runtime, SqliteConversationStore(settings.var_dir / "conversations.db"), cards)
