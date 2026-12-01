@@ -221,7 +221,7 @@ previsto no manual (seção 7.3). Num produto real, essa porta apontaria para o 
 
 CLI e API HTTP, como o enunciado permite. A API já deixa o agente pronto para um webhook de WhatsApp
 ou para uma interface web. A interface web foi planejada em três direções visuais no Figma
-(`.claude/design/figma-three-directions.js`), mas não foi construída nesta entrega: a ferramenta de
+(`.claude/design/figma-three-directions.md`), mas não foi construída nesta entrega: a ferramenta de
 design atingiu o limite de uso do plano e preferi não codificar tela sem a direção validada.
 
 ## Tratamento dos dados e suposições
