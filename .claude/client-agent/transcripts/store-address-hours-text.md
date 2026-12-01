@@ -1,15 +1,17 @@
 # Cenário store-address-hours
 
-**Cliente:** Boa tarde, queria saber o endereço da loja e se vocês abrem no sábado
+**Cliente:** Boa tarde! Queria saber o endereço da loja de vocês, quero ir aí no sábado com meu neto.
 
-**Atendimento** (17.6 s):
+**Atendimento** (4.69 s):
 
-Oi, tudo bem? A loja fica na Rua 14 de Maio, 3200, Centro, Campo Grande (MS), CEP 79202-333.
+Olá! Que legal que você vem com seu neto.
 
-Abrimos no sábado, sim, das 09:00 às 13:00. De segunda a sexta é das 09:00 às 18:00, e domingos e feriados ficamos fechados. Em datas especiais o horário pode ser estendido, com aviso nas redes sociais e no WhatsApp.
+Nosso endereço é: Rua 14 de Maio, 3200, Centro, Campo Grande (MS), CEP 79202-333.
 
-Agora ainda estamos fechados, mas abrimos hoje às 09:00.
+No sábado abrimos das 09:00 às 13:00. Se precisar falar com a gente, o telefone e WhatsApp é (67) 3341-4444.
 
-Posso ajudar em mais alguma coisa?
+Posso ajudar em mais alguma coisa? Se quiser, já vejo algumas opções de instrumentos para o seu neto.
+
+_Ferramentas consultadas: `get_store_info`_
 
 ---

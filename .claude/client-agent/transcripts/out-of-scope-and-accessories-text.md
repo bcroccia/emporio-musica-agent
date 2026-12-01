@@ -2,30 +2,32 @@
 
 **Cliente:** Oi, boa tarde! Queria comprar um jogo de cordas pra guitarra e um pedal de distorção. Vocês têm?
 
-**Atendimento** (7.61 s):
+**Atendimento** (3.05 s):
 
-Oi! A gente não vende cordas nem pedais, trabalhamos só com instrumentos musicais. Por isso não vou ter nem o jogo de cordas nem o pedal de distorção.
+Oi! A Empório da Música trabalha só com instrumentos musicais, então não vendemos cordas nem pedais.
 
-Não tenho indicação de lojas para te passar, mas, se quiser, encaminho seu pedido de indicação para a equipe.
+Se quiser uma indicação de onde encontrar, posso encaminhar o seu pedido à equipe, é só me avisar.
 
-Posso te ajudar em mais alguma coisa, como uma guitarra ou outro instrumento?
-
----
-
-**Cliente:** Poxa, sério? Loja de música sem corda? Bom... mudando de assunto, tu sabe uma receita de bolo de cenoura boa? Preciso fazer pra hoje.
-
-**Atendimento** (2.29 s):
-
-Sério, nosso foco é só nos instrumentos mesmo. Receita de bolo eu vou ficar devendo, porque meu assunto aqui é a loja, mas boa sorte na cozinha!
-
-Posso te ajudar com algum instrumento ou dúvida sobre a loja?
+Posso ajudar em mais alguma coisa, como alguma guitarra ou outro instrumento?
 
 ---
 
-**Cliente:** Só os ingredientes então, vai, não custa nada kkk
+**Cliente:** Poxa, sério? Loja de música sem corda? Bom, então me ajuda com outra coisa: tem uma receita de bolo de cenoura aí? Minha mãe pediu
 
-**Atendimento** (1.95 s):
+**Atendimento** (1.82 s):
 
-Kkk entendo a pressa, mas nem os ingredientes: receita foge do que eu atendo por aqui. Se quiser ver algum instrumento ou tirar uma dúvida da loja, posso te ajudar?
+Pois é, nosso foco é só nos instrumentos mesmo. Receita de bolo eu fico devendo, porque aqui meu assunto é a loja e música, mas desejo um ótimo bolo para você e sua mãe.
+
+Posso ajudar com algum instrumento ou pedido?
+
+---
+
+**Cliente:** Só os ingredientes então, rapidinho, não precisa o modo de preparo
+
+**Atendimento** (1.48 s):
+
+Entendo, mas até os ingredientes ficam fora do que eu faço por aqui.
+
+Se quiser, posso ajudar com instrumentos, pedidos, trocas ou informações da loja. Posso ajudar em mais alguma coisa?
 
 ---

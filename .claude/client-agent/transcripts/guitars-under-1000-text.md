@@ -1,52 +1,49 @@
 # Cenário guitars-under-1000
 
-**Cliente:** Oi! Vou começar aulas de violão e tenho até R$ 1.000. Quais violões vocês têm disponíveis nessa faixa?
+**Cliente:** Oi, tudo bem? Vou começar aulas de violão e tenho até 1000 reais. Quais violões vocês têm disponíveis nessa faixa?
 
-**Atendimento** (21.1 s):
+**Atendimento** (7.06 s):
 
-Oi! Que legal que você vai começar no violão. A primeira dica é escolher o tipo de corda:
+Oi, tudo bem? Que legal começar as aulas! Com até R$ 1.000,00, você tem boas opções.
 
-- **Nylon:** mais macia nos dedos, muito usada por iniciantes, em MPB, bossa e clássico.
-- **Aço:** som mais brilhante, comum em pop, rock e sertanejo. Exige um pouco mais dos dedos no começo.
-
-Separei algumas opções disponíveis:
+Para quem está começando, o **nylon** costuma ser mais confortável para os dedos. O **aço** tem som mais brilhante, comum no pop e no sertanejo, mas exige um pouco mais no início.
 
 **Nylon**
-- Tagima Memphis AC-39 Natural: R$ 429,90 (PIX R$ 408,41 ou 5x de R$ 85,98)
-- Yamaha C40 Natural: R$ 599,90 (PIX R$ 569,91 ou 6x de R$ 99,98)
-- Giannini GN-15 Natural: R$ 689,00 (PIX R$ 654,55 ou 6x de R$ 114,83)
+- **Tagima Memphis AC-39 Natural:** R$ 429,90 (PIX R$ 408,41 ou 5x de R$ 85,98)
+- **Rozini RC-104 Estudante:** R$ 459,90 (PIX R$ 436,91 ou 5x de R$ 91,98)
+- **Yamaha C40 Natural:** R$ 599,90 (PIX R$ 569,91 ou 6x de R$ 99,98)
+- **Giannini GN-15 Cedro Natural:** R$ 689,00 (PIX R$ 654,55 ou 6x de R$ 114,83)
 
 **Aço**
-- Shelby SN-100 Folk Preto: R$ 549,00 (PIX R$ 521,55 ou 6x de R$ 91,50)
-- Yamaha F310 Natural: R$ 699,90 (PIX R$ 664,91 ou 6x de R$ 116,65)
-- Tagima Dallas Tuner Natural: R$ 749,00 (PIX R$ 711,55 ou 7x de R$ 107,00)
+- **Shelby SN-100 Folk Preto:** R$ 549,00 (PIX R$ 521,55 ou 6x de R$ 91,50)
+- **Giannini GF-1R Folk Sunburst:** R$ 579,90 (PIX R$ 550,91 ou 6x de R$ 96,65)
+- **Yamaha F310 Natural:** R$ 699,90 (PIX R$ 664,91 ou 6x de R$ 116,65)
+- **Tagima Dallas Tuner Natural:** R$ 749,00 (PIX R$ 711,55 ou 7x de R$ 107,00)
 
-As parcelas são sem juros. Também tenho outras opções nessa faixa.
+As parcelas são sem juros e todos esses estão em estoque.
 
-Que estilo você quer tocar? Seu professor já indicou nylon ou aço? Com isso eu te ajudo a escolher, ou com qualquer outra coisa que precisar.
+Você já sabe qual estilo quer tocar ou se o professor pediu nylon ou aço? Assim eu ajudo a escolher, ou posso ajudar em mais alguma coisa.
+
+_Ferramentas consultadas: `search_products`_
 
 ---
 
-**Cliente:** Ainda não sei o estilo, gosto de MPB e pop. Qual dessas você acha que faz mais sentido pra iniciante? E tem outras opções além dessas?
+**Cliente:** Ainda não sei o estilo, gosto de pop e MPB. Qual desses você acha que faz mais sentido pra iniciante? E tem algum mais barato que 429?
 
-**Atendimento** (8.11 s):
+**Atendimento** (5.15 s):
 
-Pra começar com MPB e pop, eu iria de **Yamaha C40**, de nylon. A corda é mais confortável pra quem está aprendendo, combina muito com MPB e também funciona no pop. A descrição dele já indica pra estudantes e iniciantes: tampo em spruce, fundo e laterais em meranti.
+Para você, eu iria no **Yamaha C40 Nylon**, por R$ 599,90 (PIX R$ 569,91 ou 6x de R$ 99,98 sem juros). Temos em estoque.
 
-Ele sai por **R$ 599,90**, ou R$ 569,91 no PIX, ou 6x de R$ 99,98 sem juros. Temos 12 em estoque. Só vale confirmar com seu professor se ele prefere nylon.
+- **Feito para estudar:** a descrição do modelo indica para estudantes e iniciantes, com boa projeção sonora.
+- **Confortável:** as cordas de nylon são mais macias para os dedos.
+- **Combina com seu gosto:** o nylon é um clássico na MPB e também funciona bem em pop acústico.
 
-As outras opções disponíveis até R$ 1.000 são:
+Se mais para a frente você quiser aquele som mais brilhante do pop, aí o aço entra na conversa. Vale confirmar com o professor antes de comprar.
 
-**Nylon**
-- Rozini RC-104 Estudante: R$ 459,90
-- Yamaha C70 Natural: R$ 849,00
+Sobre preço, não encontrei nenhum violão abaixo de R$ 429,90. O mais em conta é o **Tagima Memphis AC-39 Nylon**, por R$ 429,90 (PIX R$ 408,41 ou 5x de R$ 85,98). É uma boa opção se a ideia for gastar menos no começo.
 
-**Aço**
-- Giannini GF-1R Folk Sunburst: R$ 579,90
-- Shelby SGD-195E Elétrico Sunburst: R$ 799,00
-- Tagima Woodstock Dreadnought Natural: R$ 899,00
-- Tagima TW-7 Natural, de 7 cordas: R$ 999,00 (eu não começaria por um de 7 cordas)
+Quer comparar os dois ou posso ajudar em mais alguma coisa?
 
-Quer saber mais sobre algum deles ou posso ajudar em mais alguma coisa?
+_Ferramentas consultadas: `search_products`, `get_product_details`_
 
 ---

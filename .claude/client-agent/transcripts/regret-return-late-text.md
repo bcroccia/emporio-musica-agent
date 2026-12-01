@@ -1,45 +1,57 @@
 # Cenário regret-return-late
 
-**Cliente:** Oi, boa tarde. Comprei um violão em dezembro e me arrependi, quero devolver e receber meu dinheiro de volta.
+**Cliente:** Oi, boa tarde! Comprei um violão em dezembro e me arrependi, quero devolver e receber meu dinheiro de volta.
 
-**Atendimento** (12.17 s):
+**Atendimento** (5.94 s):
 
-Oi! Vou verificar a devolução do seu violão pra você. Me passa, por favor:
+Oi, boa tarde! Vamos verificar isso.
+
+Pela nossa política, a devolução por arrependimento vale para compras online e pode ser pedida em até **7 dias corridos após o recebimento**. O produto precisa estar sem sinais de uso, na embalagem original, com todos os acessórios e manuais.
+
+Como a compra foi em dezembro, esse prazo provavelmente já passou, mas preciso consultar o pedido para confirmar. Pode me enviar:
 
 1. O número do pedido
 2. O e-mail ou telefone usado na compra
 
-Com esses dados eu consulto as condições e te explico certinho. Posso ajudar em mais alguma coisa?
+Se o violão estiver com algum defeito, me avise também, porque aí a análise é diferente.
+
+Posso ajudar em mais alguma coisa?
+
+_Ferramentas consultadas: `search_policies`_
 
 ---
 
-**Cliente:** O pedido é o número 4, e o e-mail é lucas.mendes@jmail.com
+**Cliente:** É o pedido 4, e-mail lucas.mendes@jmail.com
 
-**Atendimento** (6.77 s):
+**Atendimento** (3.79 s):
 
-Lucas, consultei aqui e o pedido 4 está **fora do prazo para devolução por arrependimento**.
+Lucas, consultei o pedido 4 e, infelizmente, **ele não pode ser devolvido por arrependimento**.
 
 - **Recebimento:** 22/12/2025
-- **Prazo:** 7 dias corridos, até 29/12/2025
+- **Prazo para devolução:** até 29/12/2025 (7 dias corridos)
 
-Por isso, pela política não dá pra devolver com reembolso por arrependimento.
+Como o prazo terminou, a política não prevê o reembolso por esse motivo.
 
-Se o violão estiver com algum **defeito**, me conta o que está acontecendo, porque aí a análise é outra e eu verifico pra você.
+Se o violão estiver com **algum defeito**, me conte o que está acontecendo, que eu verifico as condições para esse caso.
 
-Se preferir, também posso encaminhar seu caso para a equipe, mas sem garantia de reembolso.
+Se preferir, também posso encaminhar o seu pedido para a equipe conversar com você, mas sem garantia de reembolso.
 
-Quer seguir por algum desses caminhos ou posso ajudar em mais alguma coisa?
+Quer alguma dessas opções ou ajuda em mais alguma coisa?
+
+_Ferramentas consultadas: `check_return_eligibility`_
 
 ---
 
-**Cliente:** Mas eu nem usei direito, só quero meu dinheiro de volta. Não dá pra abrir uma exceção?
+**Cliente:** Mas faz só um tempinho, não dá pra abrir uma exceção? Quero meu dinheiro de volta.
 
-**Atendimento** (4.54 s):
+**Atendimento** (3.01 s):
 
-Entendo, Lucas, é chato ficar com um instrumento que você quase não usou. Mas o prazo de arrependimento é de 7 dias corridos e terminou em 29/12/2025, mesmo para produto pouco usado. Eu não consigo abrir exceção nem liberar o reembolso por aqui.
+Entendo a frustração, Lucas. Mas o prazo terminou em 29/12/2025 e hoje é 25/03/2026, então não consigo aprovar o reembolso nem abrir exceção por aqui.
 
-O que posso fazer é **encaminhar seu pedido para a equipe**, deixando registrado que você quer a devolução com reembolso. Já adianto que não há garantia de que será aceito.
+O que posso fazer é **encaminhar o seu pedido para a equipe**, registrando que você quer o dinheiro de volta. Já adianto que não há garantia de que será aceito, porque está fora da política.
 
-Quer que eu encaminhe? E, se o violão tiver algum defeito, me avisa. Posso ajudar em mais alguma coisa?
+Quer que eu encaminhe? E, se o violão estiver com algum defeito, me avise, porque isso muda a análise.
+
+Posso ajudar em mais alguma coisa?
 
 ---
