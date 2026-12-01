@@ -6,6 +6,12 @@ sozinho quando consultar os dados da operação (catálogo, estoque, preço, pro
 consultar o manual de políticas (troca, horário, pagamento, frete), e recusa com gentileza o que foge do
 escopo da loja.
 
+[![Vídeo de demonstração: terminal, API com verificação de identidade e prova](docs/media/agent-proof-cover.png)](docs/media/agent-proof.mp4)
+
+O vídeo acima (64 segundos) foi gravado com as saídas reais do agente: uma conversa pelo terminal, a
+mesma regra de verificação de identidade pela API HTTP e a prova (47 testes e a rodada do cliente
+simulado, com 7 de 7 cenários aprovados). A espera do modelo aparece acelerada e sinalizada na tela.
+
 ```text
 Você: Quanto custa o Takamine GD20? E vocês abrem sábado?
 
