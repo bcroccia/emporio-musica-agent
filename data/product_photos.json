@@ -1,0 +1,149 @@
+{
+ "note": "Fotos ilustrativas por tipo de instrumento, do Wikimedia Commons, sob a licença indicada em cada uma. Não mostram o modelo exato do produto. A primeira regra que casa (categoria e palavras do nome) vence.",
+ "photos": {
+  "classical": {
+   "file": "classical.jpg",
+   "title": "Classical Guitar two views.jpg",
+   "author": "Martin Möller",
+   "license": "CC BY-SA 2.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:Classical_Guitar_two_views.jpg"
+  },
+  "steel-natural": {
+   "file": "steel-natural.jpg",
+   "title": "Yamaha AC3R.jpg",
+   "author": "Bart N. v Schuylenburg",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Yamaha_AC3R.jpg"
+  },
+  "steel-sunburst": {
+   "file": "steel-sunburst.jpg",
+   "title": "Epiphone PR-5E VS Cutaway Acoustic Electric Guitar (Vintage Sunburst).jpg",
+   "author": "Joshu∆ Byrd",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Epiphone_PR-5E_VS_Cutaway_Acoustic_Electric_Guitar_(Vintage_Sunburst).jpg"
+  },
+  "steel-black": {
+   "file": "steel-black.jpg",
+   "title": "Black acoustic guitar leaning against a colorful wall.jpg",
+   "author": "A S M Jobaer",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Black_acoustic_guitar_leaning_against_a_colorful_wall.jpg"
+  },
+  "electro-acoustic": {
+   "file": "electro-acoustic.jpg",
+   "title": "Ovation acoustic guitar.jpg",
+   "author": "Yasu",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ovation_acoustic_guitar.jpg"
+  },
+  "seven-string": {
+   "file": "seven-string.jpg",
+   "title": "Violão sete cordas.jpg",
+   "author": "Gabrielt4e at Portuguese Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Viol%C3%A3o_sete_cordas.jpg"
+  },
+  "ukulele": {
+   "file": "ukulele.jpg",
+   "title": "Mahalo Soprano Ukulele.jpg",
+   "author": "Melissa Ursula Dawn Goldsmith",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mahalo_Soprano_Ukulele.jpg"
+  },
+  "electric": {
+   "file": "electric.jpg",
+   "title": "Fender Stratocaster Relic FCS AvR.png",
+   "author": "Auge=mit",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fender_Stratocaster_Relic_FCS_AvR.png"
+  },
+  "bass": {
+   "file": "bass.jpg",
+   "title": "Fender Precision Bass Lyte Body 1.jpg",
+   "author": "Heeps of Wiki",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fender_Precision_Bass_Lyte_Body_1.jpg"
+  },
+  "drums": {
+   "file": "drums.jpg",
+   "title": "A well-arranged drum kit sits in a rehearsal studio, featuring various drums and cymbals.jpg",
+   "author": "Shixart1985",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_well-arranged_drum_kit_sits_in_a_rehearsal_studio,_featuring_various_drums_and_cymbals.jpg"
+  },
+  "synth": {
+   "file": "synth.jpg",
+   "title": "Kurzweil Synthesizer and MIDI Keyboard Controller PC3K6.jpg",
+   "author": "Melissa Ursula Dawn Goldsmith",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kurzweil_Synthesizer_and_MIDI_Keyboard_Controller_PC3K6.jpg"
+  }
+ },
+ "rules": [
+  {
+   "category": "Violões",
+   "keywords": [
+    "7 cordas"
+   ],
+   "photo": "seven-string"
+  },
+  {
+   "category": "Violões",
+   "keywords": [
+    "eletrico"
+   ],
+   "photo": "electro-acoustic"
+  },
+  {
+   "category": "Violões",
+   "keywords": [
+    "nylon"
+   ],
+   "photo": "classical"
+  },
+  {
+   "category": "Violões",
+   "keywords": [
+    "sunburst"
+   ],
+   "photo": "steel-sunburst"
+  },
+  {
+   "category": "Violões",
+   "keywords": [
+    "preto"
+   ],
+   "photo": "steel-black"
+  },
+  {
+   "category": "Violões",
+   "keywords": [],
+   "photo": "steel-natural"
+  },
+  {
+   "category": "Ukuleles",
+   "keywords": [],
+   "photo": "ukulele"
+  },
+  {
+   "category": "Guitarras",
+   "keywords": [],
+   "photo": "electric"
+  },
+  {
+   "category": "Baixos",
+   "keywords": [],
+   "photo": "bass"
+  },
+  {
+   "category": "Baterias e Percussão",
+   "keywords": [],
+   "photo": "drums"
+  },
+  {
+   "category": "Teclados e Pianos",
+   "keywords": [],
+   "photo": "synth"
+  }
+ ]
+}
