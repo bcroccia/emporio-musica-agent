@@ -275,12 +275,12 @@ O resultado da última rodada está em `.claude/client-agent/` (relatório, tran
 
 Cinco conversas reais, geradas pelo cliente simulado contra a API, em [`examples/`](examples):
 
-1. [Violões disponíveis até R$ 1.000](examples/01-catalogo-violoes-ate-1000.md): catálogo com filtro.
-2. [Preço do Takamine GD20](examples/02-preco-takamine-gd20.md): preço, PIX, parcelas e estoque.
-3. [Endereço e horário](examples/03-endereco-e-horario.md): informações gerais da loja.
-4. [Devolução por arrependimento](examples/04-devolucao-por-arrependimento.md): **o caso não trivial**,
+1. [Violões disponíveis até R$ 1.000](examples/01-acoustic-guitars-under-1000.md): catálogo com filtro.
+2. [Preço do Takamine GD20](examples/02-takamine-gd20-price.md): preço, PIX, parcelas e estoque.
+3. [Endereço e horário](examples/03-address-and-hours.md): informações gerais da loja.
+4. [Devolução por arrependimento](examples/04-change-of-mind-return.md): **o caso não trivial**,
    com verificação de identidade, consulta ao pedido e aplicação da regra de 7 dias (seção 4.1).
-5. [Fora do escopo](examples/05-fora-do-escopo.md): acessórios que a loja não vende e uma receita de bolo.
+5. [Fora do escopo](examples/05-out-of-scope.md): acessórios que a loja não vende e uma receita de bolo.
 
 O cenário de privacidade está em
 [`.claude/client-agent/transcripts/privacy-other-customer-text.md`](.claude/client-agent/transcripts/privacy-other-customer-text.md).
@@ -317,10 +317,11 @@ fluxo de trabalho foi este:
    portões barraram, por exemplo, uma mensagem de commit longa demais e um commit sem teste.
 2. **Contexto antes de decidir.** O primeiro arquivo do repositório é `.claude/context-brief.md`, com
    objetivo, restrições, módulos e decisões em aberto. O portão não deixa escrever código sem ele.
-3. **Eu decido, o assistente executa e eu reviso.** As decisões de arquitetura (ferramentas tipadas
-   em vez de agente de SQL, regra de negócio no código, BM25 por seção, verificação de identidade,
-   data de referência) e a leitura crítica dos dados e do manual foram discutidas e revisadas por mim;
-   o assistente escreveu a maior parte do código e dos testes.
+3. **Decisões escritas antes do código.** As decisões de arquitetura (ferramentas tipadas em vez de
+   agente de SQL, regra de negócio no código, BM25 por seção, verificação de identidade, data de
+   referência) e a leitura crítica dos dados e do manual estão registradas, com o motivo de cada uma,
+   neste README e em `.claude/context-brief.md`. O assistente escreveu a maior parte do código e dos
+   testes, sempre sob as regras do item 1.
 4. **Quem construiu não valida.** A validação final não foi feita pelo mesmo assistente que escreveu o
    código, e sim por um agente cliente isolado (descrito acima), em laço até todos os cenários passarem.
    Foi esse agente que achou os dois defeitos reais da primeira rodada.
