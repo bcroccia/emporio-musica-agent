@@ -1,0 +1,10 @@
+.venv/
+var/
+__pycache__/
+*.pyc
+.pytest_cache/
+web/node_modules/
+web/dist/
+.claude/client-agent/runs/
+.DS_Store
+.env

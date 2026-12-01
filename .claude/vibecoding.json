@@ -1,0 +1,16 @@
+{
+  "source_roots": ["src"],
+  "forbidden_imports": {
+    "domain": ["application", "infrastructure", "api"],
+    "application": ["infrastructure", "api"],
+    "infrastructure": ["api"]
+  },
+  "ui_globs": ["web/src/**/*.tsx"],
+  "client_agent": {
+    "required": true,
+    "channel": "http",
+    "target": "http://127.0.0.1:8000/api/chat"
+  },
+  "context_gate": true,
+  "design_gate": true
+}

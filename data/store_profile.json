@@ -1,0 +1,21 @@
+{
+  "_curation_notes": [
+    "WhatsApp: a capa e a tabela 1.2 dizem (67) 3341-4444; a seção 7 diz (67) 3321-4500. Vale o da tabela de dados da empresa, que aparece duas vezes; a divergência foi registrada para a loja corrigir.",
+    "E-mail: a tabela 1.2 traz 'empóriodamusica' com acento, que não é domínio válido; vale contato@emporiodamusica.com.br, da capa."
+  ],
+  "name": "Empório da Música",
+  "legal_name": "Empório da Música Instrumentos Musicais Ltda.",
+  "slogan": "Sua música começa aqui.",
+  "founded": 2008,
+  "address": "Rua 14 de Maio, 3200, Centro, Campo Grande (MS), CEP 79202-333",
+  "phone_whatsapp": "(67) 3341-4444",
+  "email": "contato@emporiodamusica.com.br",
+  "opening_hours": {
+    "monday_to_friday": "09:00 às 18:00",
+    "saturday": "09:00 às 13:00",
+    "sunday_and_holidays": "fechado",
+    "note": "Em datas especiais (Black Friday, Aniversário da Loja, Natal) o horário pode ser estendido, com aviso nas redes sociais e no WhatsApp."
+  },
+  "sells": "Somente instrumentos musicais: guitarras, baixos, violões, baterias e percussão, teclados e pianos, sopros, cordas orquestrais e ukuleles.",
+  "does_not_sell": "Acessórios: cordas, palhetas, cabos, cases, pedais e amplificadores."
+}
