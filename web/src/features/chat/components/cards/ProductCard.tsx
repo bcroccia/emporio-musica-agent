@@ -33,7 +33,7 @@ export function ProductCard({ product }: { product: Product }) {
           {product.card && <> · {product.card.max_installments_no_interest}x de {formatBrl(product.card.installment_brl)}</>}
         </p>
         <div className="flex flex-wrap gap-1">
-          <Badge variant={stock.tone}>{stock.text}</Badge>
+          <Badge variant={stock.tone} className={stock.tone === 'destructive' ? 'bg-transparent text-destructive' : ''}>{stock.text}</Badge>
           {Boolean(product.active_promotion) && <Badge variant="default">Promoção</Badge>}
         </div>
       </div>

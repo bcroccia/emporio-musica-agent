@@ -10,7 +10,7 @@ export function ReturnCard({ card }: { card: CardOf<'return'> }) {
     <CardShell
       icon={Undo2}
       title={`Troca ou devolução do pedido nº ${card.order_id}`}
-      aside={<Badge variant={card.eligible ? 'default' : 'destructive'}>{card.eligible ? 'Elegível' : 'Fora do prazo ou das condições'}</Badge>}
+      aside={<Badge variant={card.eligible ? 'default' : 'outline'} className={card.eligible ? '' : 'text-destructive'}>{card.eligible ? 'Elegível' : 'Fora do prazo ou das condições'}</Badge>}
     >
       <p className="text-sm">{card.explanation}</p>
       <dl className="flex flex-col gap-2">
