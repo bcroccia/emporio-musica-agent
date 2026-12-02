@@ -1,0 +1,94 @@
+@import "tailwindcss" source("../");
+@source "../../node_modules/@oki/ui/dist/assistant-elements/ui";
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 240 6% 10%;
+  --card: 0 0% 100%;
+  --muted: 240 5% 96%;
+  --muted-foreground: 240 4% 40%;
+  --primary: 221 83% 53%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 240 5% 96%;
+  --secondary-foreground: 240 6% 10%;
+  --accent: 240 5% 96%;
+  --destructive: 0 72% 45%;
+  --border: 240 6% 90%;
+  --input: 240 6% 90%;
+  --ring: 221 83% 53%;
+  --success: 160 84% 26%;
+  --radius: 8px;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: 240 10% 4%;
+    --foreground: 240 5% 96%;
+    --card: 240 6% 8%;
+    --muted: 240 4% 12%;
+    --muted-foreground: 240 5% 65%;
+    --primary: 213 94% 68%;
+    --primary-foreground: 240 10% 4%;
+    --secondary: 240 4% 12%;
+    --secondary-foreground: 240 5% 96%;
+    --accent: 240 4% 12%;
+    --destructive: 0 91% 71%;
+    --border: 240 4% 16%;
+    --input: 240 4% 16%;
+    --ring: 213 94% 68%;
+    --success: 158 64% 52%;
+    color-scheme: dark;
+  }
+}
+
+@theme {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-destructive: hsl(var(--destructive));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  --color-success: hsl(var(--success));
+  --radius-sm: 8px;
+  --radius-md: 8px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --font-sans: 'Geist', 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    margin: 0;
+  }
+}
+
+@keyframes card-enter {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+@utility animate-card-enter {
+  animation: card-enter 240ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-card-enter { animation: none; }
+}
+
+/* A conversa do pacote vira uma coluna única, resposta sem balão e mensagem da pessoa em pílula. */
+.oki-chat-root { background: transparent; }
+.oki-chat-bubble--user { border-radius: 9999px; }
+.oki-chat-bubble--assistant { background: transparent; border: 0; padding-inline: 0; }
