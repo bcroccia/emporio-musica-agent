@@ -10,6 +10,16 @@ store's scope.
 
 The agent talks to customers in Brazilian Portuguese, because the store is in Campo Grande (MS); this documentation is in English as requested by the selection process.
 
+<p align="center">
+  <a href="docs/media/web-chat-1440.mp4"><img src="docs/media/web-chat-demo.gif" alt="Web chat demo: catalog with photos, order status with identity check, return, PIX payment and store hours" width="100%"></a>
+</p>
+
+<p align="center"><em>Web chat with real answers of the agent (click for the full MP4).</em></p>
+
+| Desktop, 1440 px | Phone, 375 px |
+|---|---|
+| <img src="docs/media/web-chat-1440.png" alt="Web chat at 1440 px with product cards and photos" width="560"> | <img src="docs/media/web-chat-375.png" alt="Web chat at 375 px" width="220"> |
+
 [![Demo video: terminal, API with identity verification, and proof](docs/media/agent-proof-cover.png)](docs/media/agent-proof.mp4)
 
 The video above (64 seconds) was recorded with the agent's real outputs: a terminal conversation, the
@@ -94,6 +104,9 @@ pytest          # 47 tests, without calling the model (they run in about 1 secon
 ```
 
 ## Architecture
+
+![Architecture diagram: interfaces, edge, application, runtime and model, domain and infrastructure](docs/media/architecture.png)
+
 
 The code follows layers with dependencies in one direction only. The domain knows nothing about the
 outside; the application knows only interfaces (ports); the infrastructure implements those ports; the

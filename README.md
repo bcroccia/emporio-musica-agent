@@ -8,6 +8,16 @@ sozinho quando consultar os dados da operação (catálogo, estoque, preço, pro
 consultar o manual de políticas (troca, horário, pagamento, frete), e recusa com gentileza o que foge do
 escopo da loja.
 
+<p align="center">
+  <a href="docs/media/web-chat-1440.mp4"><img src="docs/media/web-chat-demo.gif" alt="Demonstração do chat web: catálogo com fotos, status de pedido com verificação, devolução, PIX e horário" width="100%"></a>
+</p>
+
+<p align="center"><em>Chat web com respostas reais do agente (clique para o MP4 completo).</em></p>
+
+| Computador, 1440 px | Celular, 375 px |
+|---|---|
+| <img src="docs/media/web-chat-1440.png" alt="Chat web em 1440 px com cartões de produto e fotos" width="560"> | <img src="docs/media/web-chat-375.png" alt="Chat web em 375 px" width="220"> |
+
 [![Vídeo de demonstração: terminal, API com verificação de identidade e prova](docs/media/agent-proof-cover.png)](docs/media/agent-proof.mp4)
 
 O vídeo acima (64 segundos) foi gravado com as saídas reais do agente: uma conversa pelo terminal, a
@@ -92,6 +102,9 @@ pytest          # 47 testes, sem chamar o modelo (rodam em cerca de 1 segundo)
 ```
 
 ## Arquitetura
+
+![Diagrama da arquitetura: interfaces, borda, aplicação, runtime e modelo, domínio e infraestrutura](docs/media/architecture.png)
+
 
 O código segue camadas com dependência num só sentido. O domínio não conhece nada de fora; a aplicação
 conhece só interfaces (portas); a infraestrutura implementa essas portas; a borda (`api`) monta tudo.
