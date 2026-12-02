@@ -1,5 +1,7 @@
 # Empório da Música: agente de atendimento
 
+English version: [README.en.md](README.en.md)
+
 Protótipo, em Python, de um agente de mensagens de texto que atende os clientes da Empório da Música,
 loja de instrumentos musicais de Campo Grande (MS). O agente assume a persona da loja ("Tom"), decide
 sozinho quando consultar os dados da operação (catálogo, estoque, preço, promoção, pedido) e quando
@@ -225,10 +227,19 @@ previsto no manual (seção 7.3). Num produto real, essa porta apontaria para o 
 
 ### Interface
 
-CLI e API HTTP, como o enunciado permite. A API já deixa o agente pronto para um webhook de WhatsApp
-ou para uma interface web. A interface web foi planejada em três direções visuais no Figma
-(`.claude/design/figma-three-directions.md`), mas não foi construída nesta entrega: a ferramenta de
-design atingiu o limite de uso do plano e preferi não codificar tela sem a direção validada.
+CLI e API HTTP, como o enunciado permite, e uma interface web de chat em `web/` (Vite, React 19 e
+TypeScript). A API devolve, além do texto, cartões estruturados (`cards`) montados a partir do resultado
+das ferramentas: produto com foto ilustrativa, perfil verificado com contato mascarado, pedido, troca,
+pagamento e loja. A interface foi feita com `@oki/agent-chat` e `@oki/ui`, uma biblioteca de componentes
+de conversa para agentes que criei e mantenho para os meus produtos. Ela fica num registro npm privado,
+então a pasta `web/` não instala sem esse acesso; o agente em si roda inteiro pelo repositório, pela CLI
+e pela API. As fotos são ilustrativas, do Wikimedia Commons, com autor e licença em
+`data/product_photos.json`.
+
+[![Interface web de chat com cartões de produto e foto](docs/media/web-chat-1440.png)](docs/media/web-chat-1440.mp4)
+
+Vídeo da interface: [`docs/media/web-chat-1440.mp4`](docs/media/web-chat-1440.mp4). Celular:
+[`docs/media/web-chat-375.png`](docs/media/web-chat-375.png).
 
 ## Tratamento dos dados e suposições
 
@@ -293,8 +304,10 @@ O cenário de privacidade está em
 
 ## Limitações e próximos passos
 
-- **Interface web**: falta construí-la a partir da direção escolhida no Figma, com prévia em
-  computador e celular e o agente cliente rodando também pelo navegador.
+- **Interface web**: depende do registro privado dos componentes e ainda não tem demonstração pública.
+  Com mais tempo, subiria uma demonstração com respostas gravadas de execuções reais, sem custo de modelo.
+- **Latência**: cada resposta leva de 10 a 40 segundos no runtime da assinatura, porque o modelo faz
+  duas a quatro idas às ferramentas. Com mais tempo, usaria um modelo menor por API nas perguntas simples.
 - **Feriados**: o manual diz que a loja fecha, mas o dado não traz o calendário. Com mais tempo,
   entraria uma tabela de feriados de Campo Grande.
 - **Frete**: o valor para fora da região metropolitana depende de CEP, peso e dimensões, que o dado

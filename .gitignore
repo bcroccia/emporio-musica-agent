@@ -9,3 +9,7 @@ web/dist/
 .DS_Store
 .env
 *.egg-info/
+
+# Token do registro privado @oki: nunca versionar.
+.npmrc
+web/.npmrc
